@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-blur"></div>
+    <div class="bg-blur2"></div>
+
+    <div class="container">
+        <h1>Countdown Timer</h1>
+
+        <div class="timer-box">
+
+            <div class="circle-container">
+                <svg width="180" height="180">
+                    <circle cx="90" cy="90" r="80" class="bg-circle"></circle>
+                    <circle cx="90" cy="90" r="80" class="progress-circle"></circle>
+                </svg>
+                <div class="timer-text" id="timeDisplay">00:00</div>
+            </div>
+
+            <div class="input-row">
+                <input type="number" id="minInput" placeholder="Min">
+                <input type="number" id="secInput" placeholder="Sec">
+            </div>
+
+            <div class="buttons">
+                <button id="startBtn">Start</button>
+                <button id="pauseBtn">Pause</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sound Alert -->
+    <audio id="alarmSound" src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

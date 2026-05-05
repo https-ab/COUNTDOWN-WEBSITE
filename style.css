@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #0f0f1a;
+    height: 100vh;
+    color: white;
+    overflow: hidden;
+}
+
+/* Background blur elements */
+.bg-blur, .bg-blur2 {
+    position: fixed;
+    filter: blur(140px);
+    opacity: 0.45;
+    border-radius: 50%;
+    z-index: -10;
+}
+
+.bg-blur {
+    width: 260px; 
+    height: 260px;
+    top: 15%; 
+    left: 12%;
+    background: #ff8f3f;
+    animation: float1 10s infinite alternate ease;
+}
+
+.bg-blur2 {
+    width: 320px; 
+    height: 320px;
+    bottom: 15%; 
+    right: 8%;
+    background: #ff5f91;
+    animation: float2 12s infinite alternate ease;
+}
+
+@keyframes float1 { 
+    to { 
+        transform: translateY(60px); 
+    } 
+}
+
+@keyframes float2 { 
+    to { 
+        transform: translateX(60px); 
+    } 
+}
+
+.container {
+    text-align: center;
+    margin-top: 60px;
+}
+
+h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.timer-box {
+    width: 340px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+}
+
+/* Countdown Circle */
+.circle-container {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin: auto;
+}
+
+.bg-circle {
+    fill: none;
+    stroke: rgba(255,255,255,0.15);
+    stroke-width: 10;
+}
+
+.progress-circle {
+    fill: none;
+    stroke: #ff9f1c;
+    stroke-width: 10;
+    stroke-dasharray: 502;     /* full circumference */
+    stroke-dashoffset: 502;    /* start empty */
+    transform: rotate(-90deg);
+    transform-origin: center;
+    transition: stroke-dashoffset 1s linear;
+}
+
+.timer-text {
+    position: absolute;
+    width: 100%;
+    font-size: 32px;
+    top: 65px;
+    text-align: center;
+}
+
+/* Inputs */
+.input-row {
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+}
+
+.input-row input {
+    width: 50%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+button {
+    width: 30%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #ff9f1c;
+    color: black;
+    font-weight: 600;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+    background: #ffb85d;
+}
